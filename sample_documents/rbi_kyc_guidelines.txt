@@ -1,0 +1,113 @@
+RBI MASTER DIRECTION – KNOW YOUR CUSTOMER (KYC) DIRECTION, 2016
+(Updated as per RBI circulars through 2023)
+
+CHAPTER I – PRELIMINARY
+
+1. Short Title and Commencement
+These Directions shall be called the Reserve Bank of India (Know Your Customer (KYC)) Directions, 2016.
+
+2. Applicability
+These Directions apply to all Regulated Entities (REs) including:
+- Scheduled Commercial Banks (SCBs) including Small Finance Banks and Payments Banks
+- Local Area Banks, Regional Rural Banks
+- All Primary (Urban) Co-operative Banks
+- Non-Banking Financial Companies (NBFCs)
+- All India Financial Institutions
+
+CHAPTER II – KYC POLICY
+
+3. KYC Policy
+Every RE shall have a KYC Policy approved by its Board of Directors covering:
+a) Customer Acceptance Policy
+b) Customer Identification Procedures
+c) Monitoring of Transactions
+d) Risk Management
+
+4. Customer Acceptance Policy
+RE shall not open an account or undertake a transaction with a person whose identity cannot be verified.
+
+CHAPTER III – CUSTOMER DUE DILIGENCE (CDD)
+
+5. Customer Identification
+RE shall identify the customer and verify the customer's identity using reliable, independent source documents, data or information.
+
+6. Documents for Individual Customers
+Officially Valid Documents (OVDs) for individuals:
+a) Passport
+b) Driving Licence
+c) Voter's Identity Card
+d) Job card issued by NREGA
+e) Letter issued by the National Population Register
+f) Aadhaar Card (with consent)
+
+7. Documents for Legal Entities (Companies)
+a) Certificate of incorporation
+b) Memorandum and Articles of Association
+c) Permanent Account Number (PAN) of the entity
+d) A resolution from the Board of Directors
+e) Power of Attorney granted to its managers, officers or employees
+f) Documents relating to registered address of the entity
+g) KYC documents for all beneficial owners with ownership ≥ 10%
+h) KYC documents for all authorised signatories
+
+8. Documents for Partnership Firms
+a) Registration certificate (if registered)
+b) Partnership deed
+c) PAN of the firm
+d) KYC documents for all partners
+
+CHAPTER IV – ENHANCED DUE DILIGENCE (EDD)
+
+9. When EDD is Required
+Enhanced Due Diligence shall be applied for:
+a) Non-face-to-face customers
+b) Politically Exposed Persons (PEPs) – domestic and foreign
+c) Customers from high-risk countries identified by FATF
+d) Customers with complex or unusual transaction structures
+e) Non-resident customers
+f) Trusts, charities, NGOs
+g) Any customer assessed as high-risk by the RE
+
+10. EDD Process Requirements
+For customers requiring EDD:
+a) Obtain additional information on the customer's source of funds and source of wealth
+b) Obtain senior management approval before establishing or continuing the business relationship
+c) Conduct enhanced ongoing monitoring of the business relationship
+d) Verify the identity of the beneficial owner using additional documents
+e) More frequent transaction monitoring
+
+CHAPTER V – PERIODIC UPDATION
+
+11. Periodic Updation Requirements
+RE shall periodically update KYC records:
+a) High Risk customers: at least once every 2 years
+b) Medium Risk customers: at least once every 8 years
+c) Low Risk customers: at least once every 10 years
+
+CHAPTER VI – RISK CATEGORISATION
+
+12. Risk Categorisation
+RE shall classify customers into:
+a) Low Risk: Customers with small amounts of activity, government entities, regulated financial entities
+b) Medium Risk: Other customers not falling in high or low risk
+c) High Risk: Customers with adverse news, PEPs, high-value transactions, complex structures
+
+CHAPTER VII – TRANSACTION MONITORING
+
+13. Monitoring of Transactions
+RE shall:
+a) Undertake ongoing due diligence of the business relationship
+b) Scrutinize transactions to ensure they are consistent with customer's profile and risk category
+c) Keep records of transactions in a manner that makes them suitable for evidence in legal proceedings
+d) File Suspicious Transaction Reports (STRs) with FIU-IND within 7 days of generating suspicion
+
+14. Cash Transaction Reporting
+RE shall file Cash Transaction Reports (CTRs) for:
+- Cash transactions of value exceeding Rs. 10 lakh or its equivalent in foreign currency
+- Series of cash transactions integrally connected to each other, totalling to Rs. 10 lakh
+Frequency: Monthly filing with FIU-IND
+
+CHAPTER VIII – RECORD KEEPING
+
+15. Record Keeping Requirements
+RE shall maintain all necessary records of transactions (domestic and international) for at least five years from the date of transaction. KYC documents shall be maintained for five years after the business relationship has ended.

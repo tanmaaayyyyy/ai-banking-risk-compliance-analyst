@@ -1,0 +1,133 @@
+ANTI-MONEY LAUNDERING (AML) AND COMBATING FINANCING OF TERRORISM (CFT) POLICY
+Compliance Division | Version 2.1 | Effective: January 1, 2024
+
+SECTION 1 – LEGAL FRAMEWORK
+
+1.1 Governing Laws
+This policy is framed in compliance with:
+- Prevention of Money Laundering Act (PMLA), 2002 and rules thereunder
+- RBI Master Direction – Know Your Customer (KYC) Direction, 2016
+- Foreign Exchange Management Act (FEMA), 1999
+- Financial Intelligence Unit – India (FIU-IND) guidelines
+- FATF (Financial Action Task Force) 40 Recommendations
+- United Nations Security Council Resolutions on Terrorism Financing
+
+1.2 Three Stages of Money Laundering
+a) Placement: Introducing illicit funds into the financial system (e.g., cash deposits)
+b) Layering: Disguising the trail through complex transactions (e.g., wire transfers, shell companies)
+c) Integration: Making laundered money appear legitimate (e.g., real estate purchase)
+
+SECTION 2 – AML RED FLAGS
+
+2.1 Customer Behavior Red Flags
+- Customer reluctant to provide identity documents
+- Customer provides vague or inconsistent information about purpose of transaction
+- Customer nervous, evasive, or unusually secretive
+- Customer accompanied by unknown third party who appears to be guiding the transaction
+- Customer conducting transactions outside their normal profile
+- Customer suddenly increases transaction volumes without clear business reason
+
+2.2 Transaction Red Flags
+Cash Transactions:
+- Frequent cash deposits just below Rs. 10 lakh threshold (structuring)
+- Multiple cash deposits to the same account by different individuals
+- Cash deposits followed immediately by wire transfers
+- Customer withdrawing large cash amounts for unclear purposes
+- Cash transactions inconsistent with stated business activity
+
+Wire Transfers:
+- Frequent international wire transfers to high-risk jurisdictions
+- Round number transactions (e.g., exactly Rs. 10,00,000)
+- Back-to-back transactions through multiple accounts
+- Payments to shell companies or entities with no verifiable business
+- Customer unable to explain the business purpose of wire transfers
+
+Loan-related:
+- Loan repaid unusually early with unexplained lump-sum cash
+- Loan purpose inconsistent with borrower's business
+- Third-party loan repayments from unrelated accounts
+- Loan proceeds immediately transferred to unrelated accounts
+- Customer does not seem concerned about interest rate or loan terms
+
+2.3 Business Red Flags
+- Business with no verifiable physical presence
+- Business operating for very short period but transacting in large amounts
+- Business revenue inconsistent with industry norms
+- Unusual number of shareholders or complex ownership structure
+- Business in a high-risk sector (real estate, cash-intensive retail, crypto)
+- Customer is associated with known Politically Exposed Persons (PEPs)
+
+2.4 Geographic Red Flags
+High-risk jurisdictions (FATF non-compliant or black/grey listed countries):
+- North Korea, Iran (FATF black-listed)
+- Jurisdictions listed in RBI's caution list
+- Countries with known terrorist financing risks
+- Offshore financial centres with limited transparency
+
+SECTION 3 – TRANSACTION REPORTING OBLIGATIONS
+
+3.1 Cash Transaction Reports (CTRs)
+- Mandatory for all cash transactions (single or series) exceeding Rs. 10 lakh
+- Filed with FIU-IND on a monthly basis
+- Records must include: customer details, account details, transaction amount, purpose
+
+3.2 Suspicious Transaction Reports (STRs)
+- Filed when a transaction is suspected to involve proceeds of crime or terrorist financing
+- Time limit: Within 7 working days of generating suspicion (not of transaction date)
+- Principal Officer designated as MLRO (Money Laundering Reporting Officer) must be notified
+- Tipping off the customer is PROHIBITED under PMLA Section 8A
+- Records must be maintained for 5 years
+
+3.3 Non-Profit Organisation Transaction Reports (NTRs)
+- For transactions of Rs. 10 lakh or more involving NPOs/NGOs
+- Filed monthly with FIU-IND
+
+3.4 Cross Border Wire Transfer Reports (CBWTRs)
+- For all cross-border wire transfers of Rs. 5 lakh or above
+- Filed with FIU-IND monthly
+
+SECTION 4 – ENHANCED DUE DILIGENCE FOR HIGH-RISK CUSTOMERS
+
+4.1 Politically Exposed Persons (PEPs)
+PEPs include individuals who are or have been entrusted with prominent public functions:
+- Heads of state/government, senior politicians
+- Senior government officials, judicial officers
+- Senior executives of state-owned enterprises
+- Important political party officials
+
+Treatment of PEPs:
+- Senior management approval required before account opening
+- Source of wealth and funds must be established
+- Enhanced ongoing monitoring of all transactions
+- Annual review mandatory
+- Family members and close associates of PEPs also treated as PEPs
+
+4.2 Non-Face-to-Face Customers
+For customers onboarded remotely:
+- Video KYC (V-CIP) as per RBI guidelines
+- OTP-based Aadhaar e-KYC
+- Additional document verification through trusted third parties
+- Transactions limits applicable during V-CIP process
+
+SECTION 5 – INTERNAL CONTROLS AND TRAINING
+
+5.1 MLRO Responsibilities
+The designated Money Laundering Reporting Officer (MLRO) shall:
+- Receive and review all internal suspicious activity reports
+- Make STR filings with FIU-IND
+- Provide guidance to staff on AML matters
+- Coordinate with law enforcement as required
+- Report quarterly to Board of Directors on AML compliance status
+
+5.2 Training Requirements
+All staff must complete:
+- Mandatory AML induction training (before client-facing duties)
+- Annual AML refresher training (minimum 4 hours)
+- Role-specific training for high-risk functions (relationship managers, trade finance, etc.)
+
+5.3 Penalties for Non-Compliance
+Under PMLA Section 13:
+- Monetary penalty: Not less than Rs. 10,000 and up to Rs. 1 lakh per transaction
+- Criminal prosecution for wilful non-compliance
+- Cancellation of banking licence in extreme cases
+- Personal liability of directors and officers in cases of gross negligence
